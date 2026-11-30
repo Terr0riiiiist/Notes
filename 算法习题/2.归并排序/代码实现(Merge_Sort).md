@@ -47,7 +47,7 @@ int main(void){
 #### 归&并
 归就是把一个数组里所有的数二分成小数组直到被分成单独的数；然后执行[[Assignment_2 （二合一为有序数组）]]
 
-#### merge_sort() 详解
+#### merge_sort 详解
 ```c
 void merge_sort(int *arr, int left, int right) {
     int mid = left + (right - left) / 2;
