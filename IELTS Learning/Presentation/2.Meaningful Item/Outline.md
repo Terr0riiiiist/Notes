@@ -1,5 +1,13 @@
->       A book with signature. 
+>       A photo shot at sunset.
 
-- name: Wuthering Height by Emily Bronte.
-- appearance : old, time-tested like antique.
-- Content: A passenger has to accommodate in a house in tundra, and falls into love , having conflicts with the Protagonist.
+Reason: During the several past years, I have little memory about it. Three years ago, I was keen at photography. I bought my camera and lens, riding my bike to lots of "Wonderlands" along the coast. Time passes., Everything in my hometown changes.
+ 
+
+
+
+
+
+
+
+
+My best friend Michael is an 18-year-old Chinese girl majoring in English at Wuhan University, the most famous university in Hubei's capital.
