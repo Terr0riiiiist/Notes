@@ -1,15 +1,14 @@
 >       A photo shot at sunset.
 
-Reason: During the several past years, I have little memory about it. Three years ago, I was keen at photography. I bought my camera and lens, riding my bike to lots of "Wonderlands" along the coast. Time passes., Everything in my hometown changes, but the very moment stays forever in my disk and I could recall some details from past life.
+Reason: During the several past years, I have few memory about it. Three years ago, I was keen at photography. I bought my camera and lens, riding my bike to lots of "Wonderlands" along the coast. Time passes., Everything in my hometown changes, but the very moment stays forever in my disk and I could recall some details from past life.
 
-The moment I pressed shutter was around 6:30 p.m. I was riding in the forest path along the river. The environment was getting dimmer,  making the sunset more (adj.). We all know that the sunset & sunrise is a great scenery in our campus. My hometown is just several miles away, and the river is way bigger than the lake. So it'
+The moment I pressed shutter was around 6:30 p.m. I was riding in the forest path along the river. The environment was getting dimmer,  making the sunset more (dramatic). We all know that the sunset & sunrise is a great scenery in our campus. My hometown is just several miles away, and the river is way bigger than the lake. 
 
-My friend and I disconnected a long time ago, and the riverside park is forbidden to visit due to environment protection.Summer has long gone, sometimes I stares at the pixels on the screen.If the time backs to three years ago, I would definitely not to cut off the wire and cherish the adolescent life. 
- 
+My friend and I disconnected a long time ago, and the riverside park is forbidden to visit due to environment protection.Summer has long gone, sometimes I stare at the pixels on the screen.If I could go back three years, I would definitely not cut off the connection (with my friend) and I would cherish my youth.
 
+Now, let me walk you through the photo. The sky is split into two worlds. On the left, the light is still alive: a warm gradient runs from golden yellow to deep orange, with a few small clouds glowing like embers. On the right, the darkness is already moving in, a cold navy blue that swallows the colors little by little. I didn't plan this contrast. It was simply the moment between day and night, and I only had a few minutes to catch it before it disappeared.
 
-
-
+My favorite detail is the birds. If you look closely at the right side, you can see several flocks of wild geese flying in long lines and V-shapes, heading across the sky toward the dark. At the time, I was so focused on the colors that I hardly noticed them. Only when I opened the photo on my computer did I discover them, tiny black dots drawing lines across the sky. They look like they are flying away from the light, and somehow that makes the photo feel like a goodbye. At the very bottom, you can also see the silhouettes of cranes and buildings, which remind me that this beautiful sky was above a real, working place, not a postcard.
 
 
 
