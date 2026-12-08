@@ -1,0 +1,1 @@
+Michael, a  girl aged 18 from China, who is my bestie is majoring in English.
