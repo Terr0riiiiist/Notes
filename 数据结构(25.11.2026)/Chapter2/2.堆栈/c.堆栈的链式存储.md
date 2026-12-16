@@ -36,7 +36,7 @@ int IsEmpty(Stack S){
 void Push(ElementType item, Stack S){
 	struct SNode *TempCell;
 	TempCell = malloc(sizeof(struct SNode));
-	TempCell->Element = item;
+	TempCell->Data = item;
 	TempCell->Next = S->Next;
 	S->Next = TempCell;
  }
@@ -45,10 +45,17 @@ void Push(ElementType item, Stack S){
 #### 删除
 ```c
 ElementType Pop(Stack S) {
-	struct SNode *FirstCell*
-
-
-
-
+	struct SNode *FirstCell;
+	ElementType TopElem;
+	if (IsEmpty(S)) {
+		printf("Empty Stack!");
+		return ERROR;
+	} else {
+		FirstCell = S->Next;
+		S->Next = FirstCell->Next;
+		TopElem = FirstCell->Data;
+		free(FirstCell);
+		return TopElem;
+	}
 }
 ```

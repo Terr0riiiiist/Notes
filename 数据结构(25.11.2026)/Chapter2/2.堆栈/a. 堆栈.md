@@ -10,7 +10,7 @@
 #define MaxSize <Element Counts>
 typedef struct SNode *Stack;
 struct SNode{
-	ElementType Data[Maxsize];
+	ElementType Data[MaxSize];
 	int Top;
 };
 ```
@@ -32,8 +32,8 @@ void Push(Stack PtrS, ElementType item) {
 ```c
 #define ERROR -1
 ElementType Pop(Stack PtrS){
-	if (PtrS->Top == 0){
-		printf（“Empty Stack!")
+	if (PtrS->Top == -1){
+		printf("Empty Stack!");
 		return ERROR;
 	} else return (PtrS->Data[(PtrS->Top)--]);
 }
