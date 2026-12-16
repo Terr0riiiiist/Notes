@@ -6,11 +6,15 @@ struct SNode{
 } ;
 ```
 
+> 用链表的尾部表示最底端，链表头部表示栈顶
+> 每次只需要该
+
+
 #### 创建堆栈
 ```c
 Stack CreateStack(){
 	Stack S;
-	S = (Stack) malloc(sizeof(Stack));
+	S = (Stack) malloc(sizeof(struct SNode));
 	S->Next = NULL;
 	return S; //创建头节点，返回指针
 }
@@ -29,8 +33,21 @@ int IsEmpty(Stack S){
 #### 压入
 ```c
 void Push(ElementType item, Stack S){
-
-
-
+	struct SNode *TempCell;
+	TempCell = malloc(sizeof(struct SNode));
+	TempCell->Element = item;
+	TempCell->Next = S->Next;
+	S->Next = TempCell;
  }
+```
+
+#### 删除
+```c
+ElementType Pop(Stack S) {
+	struct SNode *FirstCell*
+
+
+
+
+}
 ```
