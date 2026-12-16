@@ -1,0 +1,1 @@
+First, I'll say something practical. The cost of living in the countryside is much lower than in the city. There aren't as many people walking around on the streets, so life feels much more peaceful and relaxed. You can really take your time and enjoy a slower pace of life. *The closer you get to nature, the more energized and confident you feel.*
