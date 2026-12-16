@@ -22,3 +22,15 @@ int IsEmpty(Stack S){
 	return (S->Next == NULL);
 }
 ```
+
+![[Excalidraw/Linked Stack|698]]
+
+
+#### 压入
+```c
+void Push(ElementType item, Stack S){
+
+
+
+ }
+```
