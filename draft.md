@@ -1,1 +1,9 @@
-First, I'll say something practical. The cost of living in the countryside is much lower than in the city. There aren't as many people walking around on the streets, so life feels much more peaceful and relaxed. You can really take your time and enjoy a slower pace of life. *The closer you get to nature, the more energized and confident you feel.*
+1.《卡拉马佐夫兄弟》
+2.《心》
+3.《寻羊冒险记》
+4.《奇鸟形状录》
+5.《潮骚》
+6.《奔马》
+7.《无影灯》
+9.《包法利夫人》
+10.《理想国》
