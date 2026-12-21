@@ -1,9 +1,20 @@
-1.《卡拉马佐夫兄弟》
-2.《心》
-3.《寻羊冒险记》
-4.《奇鸟形状录》
-5.《潮骚》
-6.《奔马》
-7.《无影灯》
-9.《包法利夫人》
-10.《理想国》
+ **Rectangle**
+--------------------------------
+- width: double = 1
+- height: double = 1
+--------------------------------
++ Rectangle()
++ Rectangle(width: double, height: double)
++ getArea(): double
++ getPerimeter(): double
+
+
+ **Stock
+-------------------------------------
++ symbol: String
++ name: String
++ previousClosingPrice: double
++ currentPrice: double
+-------------------------------------
++ Stock(symbol: String, name: String)
++ getChangePercent(): double
